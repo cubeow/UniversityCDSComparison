@@ -4,6 +4,8 @@ from CDSReader import loadCDSfromFile
 
 def barGraphData(filename, sort=True):
 
+    # Output format: [[Factor, value], [Factor, value], [Factor, value], ...]
+
     df = loadCDSfromFile(filename)
 
     aggList = []
